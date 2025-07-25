@@ -55,13 +55,26 @@ export default function AboutMe() {
         
         {/* Skills indicators */}
         <div className="mt-6 lg:mt-8 flex flex-wrap gap-3" aria-label="Skills">
-          {['Python',  'TypeScript', 'Javascript', 'React', 'Vite', 'Node.js', 'Next.js', 'Angular', 'Flask'].map((skill, index) => (
+          {[
+            { name: 'Python', gradient: 'from-blue-500 to-yellow-400' },
+            { name: 'TypeScript', gradient: 'from-blue-600 to-blue-400' },
+            { name: 'Javascript', gradient: 'from-yellow-400 to-yellow-600' },
+            { name: 'React', gradient: 'from-cyan-400 to-blue-500' },
+            { name: 'Vite', gradient: 'from-purple-500 to-yellow-400' },
+            { name: 'Node.js', gradient: 'from-green-500 to-green-700' },
+            { name: 'Next.js', gradient: 'from-black to-gray-800' },
+            { name: 'Angular', gradient: 'from-red-500 to-red-700' },
+            { name: 'Flask', gradient: 'from-gray-600 to-gray-800' }
+          ].map((skill, index) => (
             <span
-              key={skill}
-              className="px-6 py-2 text-sm font-light rounded-full transition-all duration-200 cursor-default bg-gray-800 border border-gray-700 text-gray-200 hover:bg-gray-700 hover:text-white hover:border-gray-500 hover:shadow-sm"
-              style={{ animationDelay: `${index * 100}ms` }}
+              key={skill.name}
+              className={`px-4 py-1 text-sm font-bold rounded-full transition-all duration-200 cursor-default bg-gradient-to-r ${skill.gradient} text-white border border-transparent hover:scale-105 hover:shadow-lg drop-shadow-sm`}
+              style={{ 
+                animationDelay: `${index * 100}ms`,
+                textShadow: '0 1px 2px rgba(0, 0, 0, 0.8)'
+              }}
             >
-              {skill}
+              {skill.name}
             </span>
           ))}
         </div>

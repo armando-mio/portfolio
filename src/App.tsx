@@ -1,7 +1,7 @@
 import Header from './components/Header'
 import AboutMe from './components/AboutMe'
 import Projects from './components/Projects'
-import Footer from './components/Footer'
+import Breadcrumb from './components/Breadcrumb'
 import { Helmet } from 'react-helmet-async'
 
 function App() {
@@ -19,26 +19,26 @@ function App() {
       <main className="min-h-screen bg-gradient-to-b from-black to-gray-900 flex flex-col antialiased">
         {/* Container with max-width */}
         <div className="w-full max-w-[1200px] mx-auto min-h-screen flex flex-col">
-          {/* Header - Fixed height at top */}
+          {/* Header */}
           <div className="flex-shrink-0 h-auto min-h-[20vh] lg:min-h-[25vh] flex items-center justify-center border-b border-gray-800">
             <Header />
           </div>
 
-          {/* Content sections - Fill remaining space */}
+          {/* Breadcrumb */}
+          <Breadcrumb />
+
+          {/* Content section */}
           <div className="flex-1 flex flex-col lg:flex-row min-h-0 overflow-hidden lg:overflow-visible">
-            {/* About Me - Left side / Top on mobile */}
+            {/* About Me */}
             <div className="flex-1 border-b lg:border-b-0 lg:border-r border-gray-800 overflow-y-auto lg:overflow-hidden">
               <AboutMe />
             </div>
 
-            {/* Projects - Right side / Bottom on mobile */}
+            {/* Projects */}
             <div className="flex-1 overflow-y-auto lg:overflow-hidden">
               <Projects />
             </div>
           </div>
-
-          {/* Footer */}
-          <Footer />
         </div>
       </main>
     </>

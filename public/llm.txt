@@ -1,7 +1,7 @@
 Armando Mio - Developer Portfolio
 
 About Me:
-Passionate developer with a love for creating clean, efficient solutions. I focus on building meaningful applications that solve real-world problems. When I'm not coding, you can find me exploring new technologies, contributing to open source projects, or sharing knowledge with the community.
+Hi, I'm Armando, a passionate italian developer who enjoys solving problems through efficient solutions. Currently focused on continuously building my skills by learning while developing applications.Hi, I'm Armando, a passionate italian developer who enjoys solving problems through efficient solutions. Currently focused on continuously building my skills by learning while developing applications. In my free time I either practice calisthenics, play football, watch movies, or work on some personal coding projects.In my free time I either practice calisthenics, play football, watch movies, or work on some personal coding projects.
 
 Skills: Python, TypeScript, Javascript, React, Vite, Node.js, Next.js, Angular
 
@@ -15,7 +15,7 @@ Projects:
 - Perfect-Mashup
 
 Contact:
-Email: me@armandom.io
+Email: mioarmando2000@gmail.com
 GitHub: https://github.com/armando-mio
 LinkedIn: https://linkedin.com/in/armando-mio
-Website: https://armandom.io - armando-mio.github.io/portfolio/
+Website: armando-mio.github.io/portfolio/
