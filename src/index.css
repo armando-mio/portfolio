@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  background-color: #000000;
+  color: #f9fafb;
+  margin: 0;
+  padding: 0;
+}
+
+#root {
+  width: 100%;
+}
+
+/* Media queries per schermi piccoli */
+@media (max-width: 1023px) {
+  /* Su mobile/tablet abilita scroll */
+  .h-screen {
+    min-height: 100vh;
+    height: auto;
+  }
+  
+  /* Permetti scroll verticale su mobile */
+  main {
+    overflow-y: auto !important;
+  }
+  
+  /* Header più compatto su mobile */
+  .min-h-\[30vh\] {
+    min-height: 25vh;
+  }
+}
+
+@media (max-width: 640px) {
+  /* Header ancora più compatto su schermi molto piccoli */
+  .min-h-\[30vh\] {
+    min-height: 20vh;
+  }
+  
+  /* Font size più piccolo per il titolo su mobile */
+  .text-5xl {
+    font-size: 2.5rem;
+  }
+}
+
+/* Desktop - no scroll */
+@media (min-width: 1024px) {
+  main {
+    height: 100vh;
+    overflow: hidden;
+  }
+}

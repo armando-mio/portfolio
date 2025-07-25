@@ -1,0 +1,21 @@
+Armando Mio - Developer Portfolio
+
+About Me:
+Passionate developer with a love for creating clean, efficient solutions. I focus on building meaningful applications that solve real-world problems. When I'm not coding, you can find me exploring new technologies, contributing to open source projects, or sharing knowledge with the community.
+
+Skills: Python, TypeScript, Javascript, React, Vite, Node.js, Next.js, Angular
+
+Projects:
+- Vimar-GENIALE
+- GenQuest
+- TecWebz25
+- TecWeb24-25
+- ClimateHub
+- Omegle_BlackList
+- Perfect-Mashup
+
+Contact:
+Email: me@armandom.io
+GitHub: https://github.com/armando-mio
+LinkedIn: https://linkedin.com/in/armando-mio
+Website: https://armandom.io - armando-mio.github.io/portfolio/
