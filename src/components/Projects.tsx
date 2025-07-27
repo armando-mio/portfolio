@@ -26,14 +26,8 @@ export default function Projects() {
       customDescription: "An AI assistant that supports Vimar S.p.A. technicians through a chatbot, providing answers to their questions about device information by pulling data directly from the company's official website."
     },
     { repo: "armando-mio/BRUHT_PoC" },
-    { 
-      repo: "AiREdward/GameStart",
-      customDescription: 'Concept website for a game store "GameStart", focused on accessibility and compliance with WCAG 2.2 AA standards. Built with native HTML, CSS, JavaScript, and PHP.'
-    },
-    { 
-      repo: "AiREdward/LinkinPark",
-      customDescription: 'Concept website for the band "Linkin Park", focused on accessibility and compliance with WCAG 2.2 AA standards. Built with native HTML, CSS, JavaScript, and PHP.'
-    },
+    { repo: "AiREdward/GameStart" },
+    { repo: "AiREdward/LinkinPark" },
     { repo: "armando-mio/ClimateHub" },
     { repo: "armando-mio/GAMEBOX_DB" },
     { repo: "AiREdward/SuperLeague_DB" },
