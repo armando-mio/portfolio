@@ -34,6 +34,7 @@ export default function Projects() {
       customDescription: 'Concept website for the band "Linkin Park", focused on accessibility and compliance with WCAG 2.2 AA standards. Built with native HTML, CSS, JavaScript, and PHP.'
     },
     { repo: "armando-mio/ClimateHub" },
+    { repo: "armando-mio/GAMEBOX_DB" },
     { repo: "armando-mio/Omegle_BlackList" },
     { repo: "armando-mio/Perfect-Mashup" },
     { repo: "armando-mio/BrAIn_Betting" },
