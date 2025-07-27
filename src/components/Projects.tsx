@@ -25,16 +25,21 @@ export default function Projects() {
       repo: "Byte-Your-Dreams/Vimar-GENIALE",
       customDescription: "An AI assistant that supports Vimar S.p.A. technicians through a chatbot, providing answers to their questions about device information by pulling data directly from the company's official website."
     },
+    { repo: "armando-mio/BRUHT_PoC" },
     { 
-      repo: "AiREdward/TecWebz25",
+      repo: "AiREdward/GameStart",
       customDescription: 'Concept website for a game store "GameStart", focused on accessibility and compliance with WCAG 2.2 AA standards. Built with native HTML, CSS, JavaScript, and PHP.'
     },
     { 
-      repo: "AiREdward/TecWeb24-25",
+      repo: "AiREdward/LinkinPark",
       customDescription: 'Concept website for the band "Linkin Park", focused on accessibility and compliance with WCAG 2.2 AA standards. Built with native HTML, CSS, JavaScript, and PHP.'
     },
     { repo: "armando-mio/ClimateHub" },
     { repo: "armando-mio/GAMEBOX_DB" },
+    { 
+      repo: "AiREdward/SuperLeague_DB", 
+      customDescription: "A comprehensive SQL database system designed to manage a European football super league featuring 25 elite clubs from across Europe's top divisions."
+    },
     { repo: "armando-mio/Omegle_BlackList" },
     { repo: "armando-mio/Perfect-Mashup" },
     { repo: "armando-mio/BrAIn_Betting" },

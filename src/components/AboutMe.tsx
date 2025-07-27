@@ -68,7 +68,7 @@ export default function AboutMe() {
           ].map((skill, index) => (
             <span
               key={skill.name}
-              className={`px-4 py-1 text-sm font-bold rounded-full transition-all duration-200 cursor-default bg-gradient-to-r ${skill.gradient} text-white border border-transparent hover:scale-105 hover:shadow-lg drop-shadow-sm`}
+              className={`px-4 py-1 text-sm font-bold rounded-full transition-all duration-200 cursor-default bg-gradient-to-r ${skill.gradient} text-white border-0 hover:scale-105 hover:shadow-lg drop-shadow-sm`}
               style={{ 
                 animationDelay: `${index * 100}ms`,
                 textShadow: '0 1px 2px rgba(0, 0, 0, 0.8)'
