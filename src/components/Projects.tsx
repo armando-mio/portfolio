@@ -29,6 +29,7 @@ export default function Projects() {
     { repo: "AiREdward/GameStart" },
     { repo: "AiREdward/LinkinPark" },
     { repo: "armando-mio/ClimateHub" },
+    { repo: "armando-mio/InterpolazionePolinomialeNodiLeja" },
     { repo: "armando-mio/GAMEBOX_DB" },
     { repo: "AiREdward/SuperLeague_DB" },
     { repo: "armando-mio/Omegle_BlackList" },
