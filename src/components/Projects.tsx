@@ -25,7 +25,7 @@ export default function Projects() {
       repo: "Byte-Your-Dreams/Vimar-GENIALE",
       customDescription: "An AI assistant that supports Vimar S.p.A. technicians through a chatbot, providing answers to their questions about device information by pulling data directly from the company's official website."
     },
-    { repo: "armando-mio/BRUHT_PoC" },
+    { repo: "armando-mio/RomS" },
     { repo: "AiREdward/GameStart" },
     { repo: "AiREdward/LinkinPark" },
     { repo: "armando-mio/ClimateHub" },
