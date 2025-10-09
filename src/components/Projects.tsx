@@ -33,6 +33,7 @@ export default function Projects() {
     { repo: "armando-mio/GAMEBOX_DB" },
     { repo: "AiREdward/SuperLeague_DB" },
     { repo: "armando-mio/Omegle_BlackList" },
+    { repo: "armando-mio/ViewTube" },
     { repo: "armando-mio/Perfect-Mashup" },
     { repo: "armando-mio/BrAIn_Betting" },
     { repo: "armando-mio/Fifa_Sniperbot_NodeJS" }
