@@ -1,0 +1,166 @@
+[
+  {
+    "title": "Contextual-Football-Scouting",
+    "description": "A data-driven football scouting platform mitigating Team Bias. It leverages 360° spatial data, EPV grids to evaluate a player's true decision-making under pressure.",
+    "tech": [
+      "Python",
+      "Sports Analytics",
+      "Spatial Data Analysis",
+      "Jupyter Notebook",
+      "Web Scraping",
+      "React",
+      "Supabase",
+      "PostgreSQL"
+    ],
+    "status": "Active",
+    "url": "https://github.com/ArMat-Analytics/Contextual-Football-Scouting"
+  },
+  {
+    "title": "Vimar-GENIALE",
+    "description": "An AI assistant that supports Vimar S.p.A. technicians through a chatbot, providing answers to their questions about device information by pulling data directly from the company's official website.",
+    "tech": [
+      "RAG",
+      "LLM",
+      "AI",
+      "NLP",
+      "Python",
+      "Web Scraping",
+      "Angular",
+      "PostgreSQL",
+      "Supabase",
+      "Docker",
+      "CI/CD",
+      "LATEX"
+    ],
+    "status": "Active",
+    "url": "https://github.com/Byte-Your-Dreams/Vimar-GENIALE"
+  },
+  {
+    "title": "Mobile-AR-VR-Space-Builder",
+    "description": "A cross-platform AR/VR experience built with React Native and BabylonJS. Features include ARCore/ARKit plane detection, .glb model manipulation, real-time material editing, and GPS-based sun positioning.",
+    "tech": [
+      "React Native",
+      "BabylonJS",
+      "Augmented Reality",
+      "Virtual Reality",
+      "Mobile Development",
+      "TypeScript",
+      "WebXR",
+      "ARKit",
+      "ARCore",
+      "3D Graphics",
+      "GPS"
+    ],
+    "status": "Active",
+    "url": "https://github.com/armando-mio/Mobile-AR-VR-Space-Builder"
+  },
+  {
+    "title": "SuperLeague_DB",
+    "description": "A comprehensive SQL database system designed to manage a European football super league featuring 25 elite clubs from across Europe's top divisions.",
+    "tech": [
+      "PostgreSQL",
+      "SQL",
+      "PL/pgSQL",
+      "Database Design",
+      "Relational Database",
+      "C++"
+    ],
+    "status": "Active",
+    "url": "https://github.com/AiREdward/SuperLeague_DB"
+  },
+  {
+    "title": "GameStart",
+    "description": "Concept website for a game store \"GameStart\", focused on accessibility and compliance with WCAG 2.2 AA standards. Built with native HTML, CSS, JavaScript, and PHP.",
+    "tech": [
+      "Accessibility",
+      "A11y",
+      "WCAG2.2 AA",
+      "Semantic HTML",
+      "PHP",
+      "JavaScript",
+      "HTML",
+      "CSS"
+    ],
+    "status": "Active",
+    "url": "https://github.com/AiREdward/GameStart"
+  },
+  {
+    "title": "LinkinPark",
+    "description": "Concept website for the band \"Linkin Park\", focused on accessibility and compliance with WCAG 2.2 AA standards. Built with native HTML, CSS, JavaScript, and PHP.",
+    "tech": [
+      "Accessibility",
+      "A11y",
+      "WCAG2.2 AA",
+      "Semantic HTML",
+      "PHP",
+      "JavaScript",
+      "HTML",
+      "CSS"
+    ],
+    "status": "Active",
+    "url": "https://github.com/AiREdward/LinkinPark"
+  },
+  {
+    "title": "ClimateHub",
+    "description": "Climate sensor simulator that measures levels of cloudness, wind, temperature, humidity, dust. Made with QT.",
+    "tech": [
+      "Qt",
+      "C++",
+      "QML",
+      "Simulation",
+      "Desktop Application"
+    ],
+    "status": "Active",
+    "url": "https://github.com/armando-mio/ClimateHub"
+  },
+  {
+    "title": "InterpolazionePolinomialeNodiLeja",
+    "description": "Polynomial interpolation using Leja nodes with MATLAB, featuring stable algorithms, Lebesgue constant analysis, and comparisons with equespaced nodes.",
+    "tech": [
+      "MATLAB",
+      "Numerical Analysis",
+      "Scientific Computing",
+      "Algorithms"
+    ],
+    "status": "Active",
+    "url": "https://github.com/armando-mio/InterpolazionePolinomialeNodiLeja"
+  },
+  {
+    "title": "GAMEBOX_DB",
+    "description": "A comprehensive relational database system for managing gaming retail chains, featuring multi-store operations, e-commerce integration, customer loyalty programs, and LAN party event management.",
+    "tech": [
+      "PostgreSQL",
+      "SQL",
+      "PL/pgSQL",
+      "Database Design",
+      "Relational Database",
+      "C++"
+    ],
+    "status": "Active",
+    "url": "https://github.com/armando-mio/GAMEBOX_DB"
+  },
+  {
+    "title": "Perfect-Mashup",
+    "description": "Automated browser script built with Puppeteer that takes a given song, fetches compatible mashup candidates from TuneBat.com based on musical data (e.g., key, BPM), and creates the mashup via Rave.dj.",
+    "tech": [
+      "Puppeteer",
+      "Web Automation",
+      "Web Scraping",
+      "Node.js"
+    ],
+    "status": "Active",
+    "url": "https://github.com/armando-mio/Perfect-Mashup"
+  },
+  {
+    "title": "RomS",
+    "description": "Repost on my Socials - Bot that reposts every video you send from other socials into your own socials.",
+    "tech": [
+      "Node.js",
+      "Social Media Automation",
+      "API",
+      "Bot Development"
+    ],
+    "status": "Active",
+    "url": "https://github.com/armando-mio/RomS"
+  }
+]

@@ -14,6 +14,7 @@ interface AnimatedItemProps {
   index: number;
   onMouseEnter?: MouseEventHandler<HTMLDivElement>;
   onClick?: MouseEventHandler<HTMLDivElement>;
+  className?: string;
 }
 
 const AnimatedItem: React.FC<AnimatedItemProps> = ({
@@ -22,19 +23,20 @@ const AnimatedItem: React.FC<AnimatedItemProps> = ({
   index,
   onMouseEnter,
   onClick,
+  className = "",
 }) => {
   const ref = useRef<HTMLDivElement>(null);
-  const inView = useInView(ref, { amount: 0.5, once: false });
+  const inView = useInView(ref, { amount: 0.1, once: true });
   return (
     <motion.div
       ref={ref}
       data-index={index}
       onMouseEnter={onMouseEnter}
       onClick={onClick}
-      initial={{ scale: 0.7, opacity: 0 }}
-      animate={inView ? { scale: 1, opacity: 1 } : { scale: 0.7, opacity: 0 }}
-      transition={{ duration: 0.2, delay }}
-      className="mb-4 cursor-pointer"
+      initial={{ scale: 0.95, opacity: 0 }}
+      animate={inView ? { scale: 1, opacity: 1 } : { scale: 0.95, opacity: 0 }}
+      transition={{ duration: 0.25, delay: Math.min(index * 0.05, 0.3) }}
+      className={`cursor-pointer ${className}`}
       role="listitem"
       tabIndex={0}
       aria-label={`Item ${index + 1}`}
@@ -55,6 +57,7 @@ interface AnimatedListProps {
   initialSelectedIndex?: number;
   renderItem?: (item: string, index: number) => React.ReactNode;
   "aria-label"?: string;
+  isScrollable?: boolean;
 }
 
 const AnimatedList: React.FC<AnimatedListProps> = ({
@@ -84,6 +87,7 @@ const AnimatedList: React.FC<AnimatedListProps> = ({
   initialSelectedIndex = -1,
   renderItem,
   "aria-label": ariaLabel = "Animated list",
+  isScrollable = true,
 }) => {
   const listRef = useRef<HTMLDivElement>(null);
   const [selectedIndex, setSelectedIndex] =
@@ -158,26 +162,34 @@ const AnimatedList: React.FC<AnimatedListProps> = ({
   }, [selectedIndex, keyboardNav]);
 
   return (
-    <div className={`relative h-full ${className}`} role="region" aria-label={ariaLabel}>
+    <div className={`relative ${isScrollable ? "h-full" : ""} ${className}`} role="region" aria-label={ariaLabel}>
       <div
         ref={listRef}
-        className={`h-full overflow-y-auto p-4 ${
-          displayScrollbar
-            ? "[&::-webkit-scrollbar]:w-[8px] [&::-webkit-scrollbar-track]:bg-transparent [&::-webkit-scrollbar-thumb]:bg-gray-800 [&::-webkit-scrollbar-thumb]:rounded-[4px]"
-            : "scrollbar-hide"
-        }`}
-        onScroll={handleScroll}
-        style={{
-          scrollbarWidth: displayScrollbar ? "thin" : "none",
-          scrollbarColor: "#1f2937 transparent",
-        }}
+        className={
+          isScrollable
+            ? `h-full overflow-y-auto p-4 ${
+                displayScrollbar
+                  ? "[&::-webkit-scrollbar]:w-[6px] [&::-webkit-scrollbar-track]:bg-transparent [&::-webkit-scrollbar-thumb]:bg-zinc-200 hover:[&::-webkit-scrollbar-thumb]:bg-zinc-300 [&::-webkit-scrollbar-thumb]:rounded-[3px]"
+                  : "scrollbar-hide"
+              }`
+            : "flex flex-col gap-4"
+        }
+        onScroll={isScrollable ? handleScroll : undefined}
+        style={
+          isScrollable
+            ? {
+                scrollbarWidth: displayScrollbar ? "thin" : "none",
+                scrollbarColor: "#e4e4e7 transparent",
+              }
+            : undefined
+        }
         role="list"
         aria-live="polite"
       >
         {items.map((item, index) => (
           <AnimatedItem
             key={index}
-            delay={0.1}
+            delay={0}
             index={index}
             onMouseEnter={() => setSelectedIndex(index)}
             onClick={() => {
@@ -186,24 +198,25 @@ const AnimatedList: React.FC<AnimatedListProps> = ({
                 onItemSelect(item, index);
               }
             }}
+            className={isScrollable ? "mb-4" : "h-full"}
           >
             <div
-              className={`p-4 bg-transparent backdrop-blur-sm border border-gray-800 rounded-lg ${selectedIndex === index ? "bg-opacity-20 bg-gray-800" : ""} ${itemClassName}`}
+              className={`p-4 bg-white border border-zinc-200 rounded-xl transition-all duration-300 h-full flex flex-col justify-between ${selectedIndex === index ? "border-zinc-400 bg-zinc-50/60 shadow-sm" : "shadow-[0_1px_3px_rgba(0,0,0,0.02)]"} ${itemClassName}`}
             >
-              {renderItem ? renderItem(item, index) : <p className="text-white m-0">{item}</p>}
+              {renderItem ? renderItem(item, index) : <p className="text-zinc-800 m-0">{item}</p>}
             </div>
           </AnimatedItem>
         ))}
       </div>
-      {showGradients && (
+      {isScrollable && showGradients && (
         <>
           <div
-            className="absolute top-0 left-0 right-0 h-[50px] bg-gradient-to-b from-black to-transparent pointer-events-none transition-opacity duration-300 ease bg-opacity-50"
+            className="absolute top-0 left-0 right-0 h-[40px] bg-gradient-to-b from-zinc-50 to-transparent pointer-events-none transition-opacity duration-300 ease"
             style={{ opacity: topGradientOpacity }}
             aria-hidden="true"
           ></div>
           <div
-            className="absolute bottom-0 left-0 right-0 h-[100px] bg-gradient-to-t from-black to-transparent pointer-events-none transition-opacity duration-300 ease bg-opacity-50"
+            className="absolute bottom-0 left-0 right-0 h-[80px] bg-gradient-to-t from-zinc-50 to-transparent pointer-events-none transition-opacity duration-300 ease"
             style={{ opacity: bottomGradientOpacity }}
             aria-hidden="true"
           ></div>
