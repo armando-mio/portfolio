@@ -13,7 +13,7 @@ export default function AboutMe() {
         <div className="space-y-4 lg:space-y-6">
           <div className="group">
             <p className="text-sm md:text-base text-zinc-800 leading-relaxed font-light transition-colors duration-300">
-              I'm Armando, a <strong>Sports Data Scientist</strong> and <strong>Full Stack Engineer</strong> based in Pordenone, Italy.
+              I'm Armando, a <strong>Sports Data Scientist</strong> and <strong>Software Developer</strong> based in Pordenone, Italy.
             </p>
           </div>
 
@@ -25,7 +25,7 @@ export default function AboutMe() {
 
           <div className="group">
             <p className="text-sm md:text-base text-zinc-800 leading-relaxed font-light transition-colors duration-300">
-              During the day I work as a <strong>Full Stack Engineer</strong> at <strong>Eye-Tech</strong>, where I deal with everything from database schema to developing webapps, including the officail website for the <strong><a href="https://eyof2027.org" target="_blank" rel="noopener noreferrer" className="underline font-semibold hover:text-zinc-950 transition-colors">2027 Youth Olympics</a></strong>.
+              During the day I work as a <strong>Software Developer</strong> at <strong>Eye-Tech</strong>, where I deal with everything from database schema to developing webapps, including the officail website for the <strong><a href="https://eyof2027.org" target="_blank" rel="noopener noreferrer" className="underline font-semibold hover:text-zinc-950 transition-colors">2027 Youth Olympics</a></strong>.
             </p>
           </div>
 

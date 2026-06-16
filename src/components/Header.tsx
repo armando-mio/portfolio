@@ -7,7 +7,7 @@ export default function Header() {
           Armando Mio
         </h1>
         <p className="text-xs md:text-sm font-medium tracking-[0.2em] text-zinc-500 uppercase text-center mt-1">
-          Full Stack Engineer & Aspiring Sports Data Scientist
+          Software Developer & Aspiring Sports Data Scientist
         </p>
       </div>
     </header>
