@@ -16,6 +16,36 @@
     "url": "https://github.com/ArMat-Analytics/Contextual-Football-Scouting"
   },
   {
+    "title": "Technical-Assessment-Girona-FC",
+    "description": "Football analytics project analyzing the tactical and xG impact of turnovers. Technical assessment for Girona FC.",
+    "tech": [
+      "Python",
+      "Sports Analytics",
+      "StatsBomb",
+      "Expected Goals (xG)",
+      "Data Visualization",
+      "Jupyter Notebook",
+      "LaTeX"
+    ],
+    "status": "Active",
+    "url": "https://github.com/armando-mio/Technical-Assessment-Girona-FC"
+  },
+  {
+    "title": "EPTS-Tactical-Radar",
+    "description": "EPTS Tactical Radar is an e2e sports analytics toolkit designed to process FIFA EPTS (Electronic Performance and Tracking Systems) tracking and event data. It includes a Python pipeline for detecting pass progressions, possession sequences, and attacking transitions, spatial mapping, physical summary visualization, and tactical performance analysis.",
+    "tech": [
+      "Python",
+      "JavaScript",
+      "Sports Analytics",
+      "FIFA EPTS",
+      "Spatial Data Analysis",
+      "Tactical Analysis",
+      "Tracking Data"
+    ],
+    "status": "Active",
+    "url": "https://github.com/armando-mio/EPTS-Tactical-Radar"
+  },
+  {
     "title": "Vimar-GENIALE",
     "description": "An AI assistant that supports Vimar S.p.A. technicians through a chatbot, providing answers to their questions about device information by pulling data directly from the company's official website.",
     "tech": [
